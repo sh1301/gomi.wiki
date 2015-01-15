@@ -1,3 +1,3 @@
 Welcome to the gomi wiki!
 
-[[benri|sugoku]]
+[[benri|実験場]]
